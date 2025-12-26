@@ -1,0 +1,146 @@
+{
+  "id": "33333333-4444-5555-6666-777788889999",
+  "name": "All Day Menu",
+  "title": "Coffee & Quick Bites",
+  "description": "Our coffee bar and pastries available all day",
+  "referenceId": "MENU-ALLDAY",
+  "tenantId": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890",
+  "enabled": true,
+  "storeId": "B1C2D3E4-F5A6-7890-BCDE-F12345678901",
+  "storeName": "Downtown Location",
+  "storeCode": "STORE-001",
+  "createdAt": "2025-12-18T14:07:42.880Z",
+  "updatedAt": "2025-12-18T14:07:42.880Z",
+  "deletedAt": null,
+  "version": 1,
+  "schedule": {
+    "id": "F1A2B3C4-D5E6-7890-F123-456789012345",
+    "name": "All Day Schedule",
+    "description": "Available throughout operating hours",
+    "timeChunks": [
+      {
+        "id": "352AEEFC-A388-4631-ACBD-30E5859EAB23",
+        "dayOfWeek": 0,
+        "startTime": "06:00:00",
+        "endTime": "22:00:00"
+      },
+      {
+        "id": "E61CECA8-2A84-490B-98CC-6B97E0847281",
+        "dayOfWeek": 1,
+        "startTime": "06:00:00",
+        "endTime": "22:00:00"
+      },
+      {
+        "id": "33F05494-1D2A-41A5-8764-45363E3529C6",
+        "dayOfWeek": 2,
+        "startTime": "06:00:00",
+        "endTime": "22:00:00"
+      },
+      {
+        "id": "1AB01F3D-30EA-43C6-9988-D21FCCFBA6D3",
+        "dayOfWeek": 3,
+        "startTime": "06:00:00",
+        "endTime": "22:00:00"
+      },
+      {
+        "id": "05FDB99F-B709-4B39-8C7C-6C164DEF12BA",
+        "dayOfWeek": 4,
+        "startTime": "06:00:00",
+        "endTime": "22:00:00"
+      },
+      {
+        "id": "E67B8E6B-1E92-427D-8523-9EC13420E393",
+        "dayOfWeek": 5,
+        "startTime": "06:00:00",
+        "endTime": "22:00:00"
+      },
+      {
+        "id": "671C097D-1356-48D4-B778-1A7DC4CE01EB",
+        "dayOfWeek": 6,
+        "startTime": "06:00:00",
+        "endTime": "22:00:00"
+      }
+    ],
+    "specialChunks": [],
+    "createdAt": "2025-12-18T14:07:42.880Z",
+    "updatedAt": "2025-12-18T14:07:42.880Z",
+    "deletedAt": null,
+    "version": 1,
+    "tenantId": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890"
+  },
+  "menuCategories": [
+    {
+      "categoryId": "CA711111-1111-1111-1111-111111111111",
+      "scheduleId": null,
+      "index": 1,
+      "enabled": true,
+      "categoryName": "Coffee & Espresso",
+      "categoryTitle": "Specialty Coffee & Espresso",
+      "categoryDescription": "Hand-crafted espresso beverages made from premium beans",
+      "categoryImage": "img-coffee-category.jpg",
+      "schedule": null,
+      "id": "CA711111-1111-1111-1111-111111111111",
+      "createdAt": "2025-12-18T14:07:42.880Z",
+      "updatedAt": "2025-12-18T14:07:42.880Z",
+      "deletedAt": null,
+      "version": 1,
+      "tenantId": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890",
+      "color": "#5D4037",
+      "products": [
+        {
+          "productId": "B40D1111-1111-1111-1111-111111111111",
+          "index": 1,
+          "enabled": true,
+          "name": "Espresso",
+          "title": "Classic Espresso Shot",
+          "description": "Rich and bold espresso shot, the perfect pick-me-up",
+          "referenceId": "B40D-ESP-001",
+          "disclaimer": null,
+          "available": true,
+          "ageRestricted": false,
+          "image": "img-espresso.jpg",
+          "banner": "banner-espresso.jpg",
+          "sku": "SKU-ESP-001",
+          "dexSku": null,
+          "price": 2.5,
+          "isAvailable": true,
+          "availabilitySource": "GLOBAL_DEFAULT",
+          "id": "B40D1111-1111-1111-1111-111111111111",
+          "createdAt": "2025-12-18T14:07:42.880Z",
+          "updatedAt": "2025-12-18T14:07:42.880Z",
+          "deletedAt": null,
+          "version": 1,
+          "tenantId": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890",
+          "modifierGroups": [],
+          "media": {
+            "images": [
+              {
+                "id": "img-espresso-1",
+                "createdAt": "2025-12-18T14:17:51.913Z",
+                "updatedAt": "2025-12-18T14:17:51.913Z",
+                "deletedAt": null,
+                "version": 1,
+                "name": "espresso-shot.jpg",
+                "alternativeText": "Classic espresso in a white cup",
+                "caption": null,
+                "width": 800,
+                "height": 600,
+                "formats": "{\"thumbnail\":{\"width\":234,\"height\":156,\"url\":\"http://localhost:3001/storage/A1B2C3D4-E5F6-7890-ABCD-EF1234567890/media/espresso-shot_thumbnail.jpg\",\"size\":8.2},\"small\":{\"width\":500,\"height\":333,\"url\":\"http://localhost:3001/storage/A1B2C3D4-E5F6-7890-ABCD-EF1234567890/media/espresso-shot_small.jpg\",\"size\":28.5}}",
+                "hash": "espresso-shot_abc123",
+                "ext": ".jpg",
+                "mime": "image/jpeg",
+                "size": 150.4,
+                "url": "http://localhost:3001/storage/A1B2C3D4-E5F6-7890-ABCD-EF1234567890/media/espresso-shot.jpg",
+                "provider": "local",
+                "providerMetadata": "{\"provider\":\"local\",\"path\":\"storage/media/A1B2C3D4-E5F6-7890-ABCD-EF1234567890/media/espresso-shot.jpg\",\"size\":154000,\"mimeType\":\"image/jpeg\"}",
+                "tenantId": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890"
+              }
+            ],
+            "banners": []
+          }
+        }
+      ]
+    }
+  ]
+}
+
